@@ -1,7 +1,7 @@
 <h1 align="center">👨‍💻 Marcus Vinicius de Souza Calazans</h1>
 
 <p align="center">
-  <strong>Full Stack Developer • Cloud & DevOps • Sistemas Distribuídos</strong><br>
+  <strong>Full Stack Developer • Cloud & DevOps • E apaixonado por Java</strong><br>
   Apaixonado por arquitetura, automação, boas práticas e evolução constante.  
 </p>
 
